@@ -29,9 +29,10 @@ defmodule AshPlanningCenter.MixProject do
 
   defp deps do
     [
-      {:ash, "~> 3.33"},
+      {:ash, "~> 3.0 and >= 3.38.0"},
       {:req, "~> 0.7.4"},
       {:jason, "~> 1.4"},
+      # SWAP_TO_HEX_ON_RELEASE: pinned ref until the needed ggen_igniter version is on Hex
       {:ggen_igniter,
        github: "seanchatmangpt/ggen_igniter",
        ref: "dc08680b807d5e1742b3d584aa67c5e39de4844a",
